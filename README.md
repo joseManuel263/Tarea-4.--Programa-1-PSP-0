@@ -1,3 +1,26 @@
+Tiempo de ejecución
+
+Tomé más tiempo del que debí para completar el proyecto.
+
+Esto se debió principalmente a la inexperiencia inicial con PSP y a subestimar la planificación de cada fase.
+
+En el futuro, debo estimar tiempos más realistas y seguir los pasos de PSP rigurosamente para evitar desviaciones.
+
+Percepción del uso de PSP
+
+Inicialmente pensé que estar atado al PSP me quitaría mucho tiempo, cuando en realidad, seguirlo hubiera facilitado la organización y la revisión del trabajo.
+
+La disciplina que impone PSP ayuda a detectar errores más temprano y evita retrabajos, aunque al inicio pueda parecer lento.
+
+Fase de codificación
+
+La fase de codificación fue caótica porque no podía ver los resultados ni identificar errores fácilmente.
+
+Esto provocó que, después de finalizar la codificación, tuviera que regresar a fases anteriores (diseño y planificación) para corregir errores y ajustar detalles.
+
+Una lección clave es realizar revisiones parciales y pruebas constantes durante la codificación, siguiendo las etapas del PSP, para reducir retrabajos.
+
+
 # Tarea4
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
